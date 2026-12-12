@@ -1,5 +1,6 @@
 Weather-API-Integration
 
+
 COMPANY: CODTECH IT SOLUTIONS.
 
 NAME: KANDULA.NITHYA POOJITH
@@ -12,9 +13,12 @@ DURATION: 8 weeks.
 
 MENTOR: NEELA SANTHOSH
 
+
 Description:
 
 A full-stack Weather Application built using React.js, Spring Boot, and the OpenWeather API. The application allows users to search for a city and view real-time weather information through a responsive and user-friendly interface.
+
+
 Technologies Used:
 
 Frontend: HTML, CSS, JavaScript, React.js, Vite
@@ -26,6 +30,7 @@ External API: OpenWeather API
 Hosting: Localhost.
 
 Editor: Visual Studio Code.
+
 
 Features:
 
@@ -45,11 +50,14 @@ Features:
 
 8.Error Handling: Handle invalid city names and API request errors.
 
+
 OUTPUT:
 
 <img width="1917" height="968" alt="Screenshot 2026-12-08 225626" src="https://github.com/user-attachments/assets/8b456dc0-de58-46f0-94fc-066f00bff46b" />
 
+
 How to Run the Project
+
 
 Prerequisites:
 
@@ -96,6 +104,7 @@ npm run dev
 Open the local URL displayed in the terminal, usually:
 
 http://localhost:5173
+
 
 AUTHOR:
 
